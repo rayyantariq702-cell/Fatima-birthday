@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatima 🌷 My Heart</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(rgba(255,240,245,0.92),rgba(240,255,240,0.92)),
+url('https://images.unsplash.com/photo-1525310072745-f49212b5ac6d');
+background-size:cover;
+background-attachment:fixed;
+color:#444;
+overflow-x:hidden;
+}
+
+header{
+text-align:center;
+padding:70px 20px;
+background:rgba(255,182,193,0.7);
+}
+
+header h1{
+font-family:'Great Vibes',cursive;
+font-size:4em;
+color:#d81b60;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #ff69b4;}
+to{text-shadow:0 0 30px #ff1493;}
+}
+
+nav{
+background:#c8e6c9;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+margin:12px;
+text-decoration:none;
+color:#2e7d32;
+font-weight:600;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+h2{
+color:#e91e63;
+margin-bottom:25px;
+}
+
+.countdown{
+font-size:2em;
+font-weight:bold;
+color:#d63384;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:white;
+width:260px;
+padding:20px;
+border-radius:18px;
+box-shadow:0 6px 18px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+border-radius:15px;
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+border-radius:25px;
+background:#f06292;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#ec407a;
+}
+
+textarea{
+width:80%;
+padding:12px;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+.photo-gallery img{
+width:220px;
+margin:10px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#c8e6c9;
+padding:20px;
+text-align:center;
+}
+
+/* Floating Hearts */
+.heart{
+position:fixed;
+color:#ff69b4;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh) scale(0.5);}
+100%{transform:translateY(-10vh) scale(1.5);}
+}
+
+@media(max-width:768px){
+.gallery{flex-direction:column;align-items:center;}
+.photo-gallery img{width:90%;}
+header h1{font-size:2.8em;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Happy Birthday My Precious Fatima 💖🌷</h1>
+<p>You are my most beautiful dua, my calm, my happiness, my everything.</p>
+</header>
+
+<nav>
+<a href="#countdown">Countdown</a>
+<a href="#jewelry">Jewelry</a>
+<a href="#flowers">Tulips</a>
+<a href="#memories">Memories</a>
+<a href="#messages">Love Notes</a>
+<a href="#event">Celebration</a>
+</nav>
+
+<section id="countdown">
+<h2>⏳ Countdown to 23 February</h2>
+<div class="countdown" id="timer"></div>
+</section>
+
+<section id="jewelry">
+<h2>💍 Pakistani Bangles & Jhumkas For My Queen</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9">
+<h3>Royal Kundan Jhumkas</h3>
+<p>Traditional Pakistani Design<br>Rs 3,500</p>
+<button onclick="wishlist()">Add to Wishlist 💕</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622396481228-2e7f7d8f9c4d">
+<h3>Golden Chooriyan Set</h3>
+<p>Elegant Bridal Bangles<br>Rs 4,800</p>
+<button onclick="wishlist()">Add to Wishlist 💖</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfabef2">
+<h3>Colorful Mehndi Bangles</h3>
+<p>Glass & Gold Mix<br>Rs 2,900</p>
+<button onclick="wishlist()">Add to Wishlist 💘</button>
+</div>
+
+</div>
+</section>
+
+<section id="flowers">
+<h2>🌷 Tulips Just For You</h2>
+<p>Pink Tulips – Sweetness & Care 💕</p>
+<p>Red Tulips – Deep Love ❤️</p>
+<p>White Tulips – Pure Heart 🤍</p>
+</section>
+
+<section id="memories">
+<h2>📸 Our Beautiful Memories</h2>
+<div class="photo-gallery">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+</div>
+</section>
+
+<section id="messages">
+<h2>💌 Leave A Love Note</h2>
+<textarea id="wish" rows="4" placeholder="Write something sweet..."></textarea><br><br>
+<button onclick="addWish()">Send Love 💖</button>
+<div id="wishes"></div>
+</section>
+
+<section id="event">
+<h2>🎂 Birthday Celebration</h2>
+<p>Date: 23 February</p>
+<p>Time: 7:00 PM</p>
+<p>Location: A Surprise Just For You 💝</p>
+<button onclick="alert('RSVP Confirmed 💕')">RSVP</button>
+<br><br>
+<button onclick="alert('A virtual hug & flowers sent to Fatima 💐💖')">Send Virtual Gift 🎁</button>
+</section>
+
+<footer>
+Made with endless love for Fatima 💖🌷
+</footer>
+
+<audio autoplay loop>
+<source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<script>
+// Countdown
+let birthday = new Date("Feb 23, 2026 00:00:00").getTime();
+let x = setInterval(function(){
+let now = new Date().getTime();
+let distance = birthday - now;
+
+let days = Math.floor(distance/(1000*60*60*24));
+let hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+let minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+let seconds = Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("timer").innerHTML =
+days+"d "+hours+"h "+minutes+"m "+seconds+"s ";
+
+if(distance < 0){
+clearInterval(x);
+document.getElementById("timer").innerHTML = "🎉 Happy Birthday My Love 💖";
+}
+},1000);
+
+// Wishlist
+function wishlist(){
+alert("Added for my Queen 💖");
+}
+
+// Wishes
+function addWish(){
+let wish = document.getElementById("wish").value;
+if(wish.trim() !== ""){
+let p = document.createElement("p");
+p.textContent = wish;
+document.getElementById("wishes").appendChild(p);
+document.getElementById("wish").value="";
+}
+}
+
+// Floating Hearts
+setInterval(function(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>{heart.remove();},6000);
+},800);
+</script>
+
+</body>
+</html>
